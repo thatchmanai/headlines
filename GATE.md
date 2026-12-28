@@ -303,6 +303,25 @@ nothing in this record is a legal opinion or a certification.
      Dec 28, 2026, 9:05 AM ET ("Proceed with the Headlines
      publish in that folder"), and publication resumed from the
      staged tree, unchanged.
+   - **Publication completed (Dec 28, 2026).** The public
+     repository `thatchmanai/headlines` was created from this
+     staged tree and pushed; the v1.30 GitHub release carries
+     the release-signed APK (SHA-256 8cabcc56…), verified by
+     read-back — the release asset's API digest and an
+     independent download both match the local build hash, and
+     the README renders on the repository home. A 192×192
+     `docs/icon.png` was added for the app catalogs. The clone
+     kit was refreshed to the release-signed 1.30 APK, and the
+     catalog submissions were filed: Immortal PR #288
+     (starbrightlab/immortal, `catalog.json`, "Portal Originals")
+     and OpenPortal PR #34 (andronedev/openportal, against
+     `develop`) — both open for their maintainers at the time of
+     this entry. Device install and the debug→release
+     signing-line migration on the owner's aunt's Portal Mini
+     remain owed: the Mini was unreachable on adb throughout,
+     and the migration must not wipe her stored feed list when
+     it happens. Full record: LEGAL-CHECK.md, completion
+     section.
 5. **Outward scan** of the final tree, repeated after every fix.
    The v1.28 scan (grep-class pattern review of the 18-file tree;
    no dedicated secrets scanner is installed on the build
