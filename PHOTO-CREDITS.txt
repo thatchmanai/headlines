@@ -1,0 +1,68 @@
+Bundled backdrop photos (assets/photos/) — full credits.
+These are also shown in the app under Settings -> Photo credits.
+Backdrops are intended as illustrations only; they do not depict the stories shown.
+Every backdrop is shown blurred (v1.29), to reduce detail; a large
+or well-known face, sign or landmark may still be recognizable.
+The licenses below permit the adaptation; the blur is disclosed
+here as a modification, and full attribution remains required.
+
+The bundled photographs below are the only pictures in the app.
+Per-article illustrations (v1.27–v1.29: openly licensed pictures
+looked up per story on Openverse and Wikimedia Commons) were
+removed entirely in v1.30: the app looks up no picture for any
+story, and no photo supplied by a story's own feed is fetched or
+displayed at any setting.
+
+Licensing note: the photos in assets/photos/ are NOT covered by the
+app's PolyForm Noncommercial license (see LICENSE). Each photo stays
+under the license named below. capitol.jpg is a derivative (resized)
+of a CC BY-SA 3.0 work and remains CC BY-SA 3.0.
+
+Wikimedia Commons:
+storm.jpg    "Cumulonimbus storm clouds over sunflower field, Ukraine"
+             by Domalchuk — CC BY 4.0
+             License: https://creativecommons.org/licenses/by/4.0
+             https://commons.wikimedia.org/wiki/File:Cumulonimbus_storm_clouds_over_sunflower_field_Ukraine.jpg
+             Resized to 1280x800.
+sky.jpg      "Calm after the storm" by C. Duran/ESO — CC BY 4.0
+             License: https://creativecommons.org/licenses/by/4.0
+             https://commons.wikimedia.org/wiki/File:Calm_after_the_storm_(calm_after_storm2-cc).jpg
+             Cropped to the sky only, resized to 1280x800.
+capitol.jpg  "Capitol at Dusk 2" by Martin Falbisoner — CC BY-SA 3.0
+             License: https://creativecommons.org/licenses/by-sa/3.0
+             https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg
+             Resized to 1280x800.
+city1.jpg    "Skyscrapers from below" by Davide Ragusa — CC0
+             License: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+             https://commons.wikimedia.org/wiki/File:Skyscrapers_from_below_(Unsplash).jpg
+             Cropped and resized to 1280x800. (Generic office towers;
+             no signage or landmark — checked visually, Dec 27, 2026.)
+
+Unsplash via Lorem Picsum (Unsplash License):
+License: https://unsplash.com/license
+city3.jpg    picsum 192  — Adam Przewoski (cafe window silhouettes)
+             https://unsplash.com/photos/umchkHwkdyM
+blur1.jpg    picsum 274  — Wojtek Witkowski (city lights at night; heavily blurred by the app author)
+             https://unsplash.com/photos/h7rOzTmGxWE
+blur2.jpg    picsum 122  — Vadim Sherbakov (city riverfront at night; heavily blurred by the app author)
+             https://unsplash.com/photos/xS_RzdD5CFE
+             (Unsplash page URLs resolved from the Picsum API by photo
+             ID, Dec 27, 2026, and recorded here in full. The three
+             pages were fetched the same day and carry the credited
+             photographers' names and the Unsplash License.)
+
+Removed Dec 27, 2026 (publish gate): an earlier build carried two
+further Commons photos — a named hospital's emergency entrance and a
+specific church — used as generic backdrops. Identifiable real places
+do not ship as generic scenery; the buckets were removed. The same
+pass removed city2.jpg (picsum 1067, Kevin Young): reviewed closely,
+it is a recognizable Chicago skyline — an identifiable real place,
+so it does not ship as generic local scenery either.
+
+Swapped Dec 27, 2026 (publish gate): city1.jpg was picsum 1031
+(Mike Wilson, a glass skyscraper from below). The Picsum API's
+Unsplash page URL for that ID could not be verified as resolving —
+fetched the same way as the other three, it returned Unsplash's
+not-found page, and direct verification was not available — so the
+photo's provenance could not be fully documented and it was replaced
+with the CC0 Wikimedia Commons photograph credited above.
